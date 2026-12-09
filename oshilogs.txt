@@ -12,39 +12,35 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Gisya =====
-[1]Gisya       |13:46:13 | 08-12-2026| login OK @vgisyaa | score=4170 rank=1477
-[1]Gisya       |13:46:13 | 08-12-2026| serverTime=2026-12-08T13:46:12.000Z local=2026-12-08T13:46:13.261Z
+[1]Gisya       |15:41:32 | 09-12-2026| login OK @vgisyaa | score=4210 rank=1436
+[1]Gisya       |15:41:32 | 09-12-2026| serverTime=2026-12-09T15:41:31.000Z local=2026-12-09T15:41:32.101Z
 --> [1]Gisya menjalankan: Claim Daily
-[1]Gisya       |13:46:14 | 08-12-2026| daily: OK +10 poin score=4180
---> [1]Gisya menjalankan: Auto All Tasks (3 pending)
-[1]Gisya       |13:46:16 | 08-12-2026| [1/3] 504d851f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"504d851f-9726-4be2-a815-629702e3ac51","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213029300198982 | proof=https://x.com/vgisyaa/status/2130297277943282854
-[1]Gisya       |13:46:16 | 08-12-2026| delay 10s...
-[1]Gisya       |13:46:28 | 08-12-2026| [2/3] fbadb2a5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"504d851f-9726-4be2-a815-629702e3ac51","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213029300198982 | proof=https://x.com/vgisyaa/status/2130297624046904510
-[1]Gisya       |13:46:28 | 08-12-2026| delay 10s...
-[1]Gisya       |13:46:39 | 08-12-2026| [3/3] bdc9dfa9 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"504d851f-9726-4be2-a815-629702e3ac51","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213029300198982 | proof=https://x.com/vgisyaa/status/2130297387733302046
-[1]Gisya       |13:46:39 | 08-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Gisya       |13:46:41 | 08-12-2026| [1/1] 504d851f (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"504d851f-9726-4be2-a815-629702e3ac51","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130293001989824 | proof=https://x.com/vgisyaa/status/2130297721355116071
+[1]Gisya       |15:41:33 | 09-12-2026| daily: OK +10 poin score=4220
+--> [1]Gisya menjalankan: Auto All Tasks (1 pending)
+[1]Gisya       |15:41:35 | 09-12-2026| [1/1] 8e9b6965 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213050098570568 | proof=https://x.com/vgisyaa/status/2130688735911506309
+[1]Gisya       |15:41:35 | 09-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Gisya       |15:41:36 | 09-12-2026| [1/1] 8e9b6965 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"8e9b6965-af6f-4454-85aa-00cd79884016","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130500985705681 | proof=https://x.com/vgisyaa/status/2130688897082306764
 --> [1]Gisya menjalankan: Watch Anime
-[1]Gisya       |13:46:41 | 08-12-2026| watch: semua video sudah completed
+[1]Gisya       |15:41:36 | 09-12-2026| watch: semua video sudah completed
 --> [1]Gisya menjalankan: Read Article
-[1]Gisya       |13:46:43 | 08-12-2026| news: 38/38 artikel selesai dibaca
-[1]Gisya       |13:46:44 | 08-12-2026| mint eligibility: {"userId":"1715863199340466176","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
-[1]Gisya       |13:46:44 | 08-12-2026| news: semua artikel sudah dibaca
+[1]Gisya       |15:41:38 | 09-12-2026| news: 38/38 artikel selesai dibaca
+[1]Gisya       |15:41:38 | 09-12-2026| mint eligibility: {"userId":"1715863199340466176","wallet":{"state":"registered","ready":true},"youtube":{"url":"","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":null,"note":"","checkedAt":null,"a
+[1]Gisya       |15:41:38 | 09-12-2026| news: semua artikel sudah dibaca
 --> [1]Gisya menjalankan: Quiz Anime
 --> [1]Gisya menjalankan: Music Missions (realtime, bisa lama!)
-[1]Gisya       |13:46:46 | 08-12-2026| music: kedua misi sudah tercapai, stop
-[1]Gisya       |13:46:46 | 08-12-2026| mission music-listens-10: sudah diklaim
-[1]Gisya       |13:46:46 | 08-12-2026| mission music-minutes-30: sudah diklaim
-[1]Gisya       |13:46:46 | 08-12-2026| mission anime-completed-3: sudah diklaim
+[1]Gisya       |15:41:40 | 09-12-2026| music: kedua misi sudah tercapai, stop
+[1]Gisya       |15:41:40 | 09-12-2026| mission music-listens-10: sudah diklaim
+[1]Gisya       |15:41:40 | 09-12-2026| mission music-minutes-30: sudah diklaim
+[1]Gisya       |15:41:40 | 09-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Gisya menjalankan: Claim Missions
-[1]Gisya       |13:46:46 | 08-12-2026| mission music-listens-10: sudah diklaim
-[1]Gisya       |13:46:46 | 08-12-2026| mission music-minutes-30: sudah diklaim
-[1]Gisya       |13:46:46 | 08-12-2026| mission anime-completed-3: sudah diklaim
+[1]Gisya       |15:41:40 | 09-12-2026| mission music-listens-10: sudah diklaim
+[1]Gisya       |15:41:40 | 09-12-2026| mission music-minutes-30: sudah diklaim
+[1]Gisya       |15:41:40 | 09-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Gisya menjalankan: Check Eligibility
 
 --- eligibility [1]Gisya ---
-  @vgisyaa | score=4170 rank=1477
-  tasks    [#############-------] 5/8
+  @vgisyaa | score=4210 rank=1436
+  tasks    [#################---] 5/6
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +51,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Gisya menjalankan: Read Manga
-[1]Gisya       |13:46:50 | 08-12-2026| manga: 0/13 chapter belum completed
+[1]Gisya       |15:41:43 | 09-12-2026| manga: 0/13 chapter belum completed
 --> [1]Gisya menjalankan: Get Gift
-[1]Gisya       |13:46:52 | 08-12-2026| gift: 3/12 belum diterima
-[1]Gisya       |13:46:53 | 08-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Gisya       |13:46:55 | 08-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Gisya       |13:46:58 | 08-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Gisya       |15:41:45 | 09-12-2026| gift: 3/12 belum diterima
+[1]Gisya       |15:41:45 | 09-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Gisya       |15:41:48 | 09-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Gisya       |15:41:51 | 09-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Gisya menjalankan: Setup Profile
-[1]Gisya       |13:47:01 | 08-12-2026| profile: bio="https://x.com/vgisyaa" fav=mony rewardAt=1791686908
-[1]Gisya       |13:47:01 | 08-12-2026| profile: bonus sudah diklaim, skip
+[1]Gisya       |15:41:53 | 09-12-2026| profile: bio="https://x.com/vgisyaa" fav=mony rewardAt=1791686908
+[1]Gisya       |15:41:53 | 09-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Gisya menjalankan: Bind Wallet
-[1]Gisya       |13:47:01 | 08-12-2026| wallet: sudah terikat HzFG9oMvQZ... (solana)
+[1]Gisya       |15:41:54 | 09-12-2026| wallet: sudah terikat HzFG9oMvQZ... (solana)
 
 == RINGKASAN ==
-- Gisya: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Gisya: daily=claimed | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
